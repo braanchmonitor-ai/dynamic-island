@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Dynamic Island</string>
+    <string name="listener_label">Dynamic Island notification access</string>
+</resources>
